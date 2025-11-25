@@ -9,6 +9,8 @@ public class UIAnimations : MonoBehaviour
     [SerializeField] private Vector3 startPos;
     [SerializeField] private RectTransform currentTransform;
     [SerializeField] private Vector2 size;
+
+    [SerializeField] private AudioClip buttonPress;
     
     public void SizeUP(GameObject UIOBJ)
     {
@@ -29,7 +31,7 @@ public class UIAnimations : MonoBehaviour
         {
             yield return null;
             t += Time.deltaTime / 2;
-            currentTransform.localPosition = Vector3.Lerp(currentTransform.localPosition, new Vector3(startPos.x, startPos.y + 10), t);
+            currentTransform.localPosition = Vector3.Slerp(currentTransform.localPosition, new Vector3(startPos.x, startPos.y + 15), t);
         }
     }
     public void CLICK(GameObject UIOBJ)
@@ -38,6 +40,7 @@ public class UIAnimations : MonoBehaviour
     }
     private IEnumerator Click(GameObject UIOBJ)
     {
+        SFXManager.instance.PlaySFX(buttonPress);
         currentTransform = UIOBJ.GetComponent<RectTransform>();
         size = currentTransform.localScale;
         float t = 0;
