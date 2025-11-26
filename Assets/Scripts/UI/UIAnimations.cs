@@ -51,7 +51,6 @@ public class UIAnimations : MonoBehaviour
             currentTransform.localScale = Vector3.Lerp(size, (size*.90f), t);
         }
         currentTransform.localScale = size;
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
 }
