@@ -149,6 +149,7 @@ GameObject:
   - component: {fileID: 284097966518733953}
   - component: {fileID: 7707469327662325618}
   - component: {fileID: 683671289917456448}
+  - component: {fileID: 1609156474505210416}
   m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
@@ -257,7 +258,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 284097966518733953}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1609156474505210416}
+        m_TargetAssemblyTypeName: UIAnimations, Assembly-CSharp
+        m_MethodName: CLICK
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 4842816472611282086}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &683671289917456448
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -275,7 +288,7 @@ MonoBehaviour:
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 0}
+        - m_Target: {fileID: 1609156474505210416}
           m_TargetAssemblyTypeName: UIAnimations, Assembly-CSharp
           m_MethodName: SizeUP
           m_Mode: 2
@@ -286,12 +299,12 @@ MonoBehaviour:
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
-          m_CallState: 1
+          m_CallState: 2
   - eventID: 1
     callback:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 0}
+        - m_Target: {fileID: 1609156474505210416}
           m_TargetAssemblyTypeName: UIAnimations, Assembly-CSharp
           m_MethodName: SizeDOWN
           m_Mode: 2
@@ -302,4 +315,21 @@ MonoBehaviour:
             m_FloatArgument: 0
             m_StringArgument: 
             m_BoolArgument: 0
-          m_CallState: 1
+          m_CallState: 2
+--- !u!114 &1609156474505210416
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4842816472611282086}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0fb075d90d102f4e89132ed8c93e97a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIAnimations
+  currentObject: {fileID: 0}
+  startPos: {x: 0, y: 0, z: 0}
+  currentTransform: {fileID: 0}
+  size: {x: 0, y: 0}
+  buttonPress: {fileID: 0}
